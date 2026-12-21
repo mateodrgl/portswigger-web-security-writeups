@@ -27,7 +27,7 @@
    GET /image?filename=../../../etc/passwd HTTP/2
    ```
 5. Click **Send** and inspect the HTTP response. The server returns a `200 OK` status code along with the raw contents of the `/etc/passwd` file, solving the lab.
-![Burp Repeater Proof](.images/03-path-traversal-proof.png)
+![Burp Repeater Proof](./images/03-path-traversal-proof.png)
 
 ---
 
