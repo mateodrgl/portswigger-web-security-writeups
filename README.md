@@ -16,7 +16,7 @@ I have completed the **Server-side vulnerabilities** learning path. Below is a c
 
 | # | Vulnerability Category | Lab Title | Difficulty | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
+| 1 | **Path Traversal** | *File path traversal, simple case* | Apprentice | [View Write-up](./server-side/03-path-traversal.md) |
 | 2 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
 | 3 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
 | 4 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
