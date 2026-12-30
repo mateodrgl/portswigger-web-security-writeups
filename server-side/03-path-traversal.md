@@ -8,7 +8,7 @@
 ---
 
 ## 1. Executive Summary
-> This lab contains a path traversal vulnerability in the display of product images. By manipulating the `filename` query parameter with directory traversal sequences (`../`), an attacker can escape the intended web image directory and retrieve arbitrary sensitive files from the server's filesystem, such as '/etc/passwd'.
+This lab contains a path traversal vulnerability in the display of product images. By manipulating the `filename` query parameter with directory traversal sequences (`../`), an attacker can escape the intended web image directory and retrieve arbitrary sensitive files from the server's filesystem, such as '/etc/passwd'.
 
 ---
 
