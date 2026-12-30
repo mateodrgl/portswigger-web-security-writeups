@@ -5,8 +5,8 @@ Welcome to my web application security repository! Here, I document my hands-on 
 ---
 
 ## Tools & Skills Demonstrated
-* **[...]**
-* **[...]**
+* Web Browser
+* Browser Developer Tools (Inspect Element / Page Source)
 * **[...]**
 
 ---
@@ -17,7 +17,7 @@ I have completed the **Server-side vulnerabilities** learning path. Below is a c
 | # | Vulnerability Category | Lab Title | Difficulty | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | **Path Traversal** | *File path traversal, simple case* | Apprentice | [View Write-up](./server-side/03-path-traversal.md) |
-| 2 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
+| 2 | **Access Control** | *User ID controlled by request parameter, with password disclosure* | Apprentice | [View Write-up](./server-side/12-access-control.md) |
 | 3 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
 | 4 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
 | 5 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
