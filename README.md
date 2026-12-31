@@ -18,7 +18,7 @@ I have completed the **Server-side vulnerabilities** learning path. Below is a c
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | **Path Traversal** | *File path traversal, simple case* | Apprentice | [View Write-up](./server-side/03-path-traversal.md) |
 | 2 | **Access Control** | *User ID controlled by request parameter, with password disclosure* | Apprentice | [View Write-up](./server-side/12-access-control.md) |
-| 3 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
+| 3 | **Authentication** | *Username enumeration via different responses* | Apprentice | [View Write-up](./server-side/08-authentication.md) |
 | 4 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
 | 5 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
 | 6 | **[Topic]** | *[Title]* | Apprentice | [View Write-up](./server-side/file.md) |
